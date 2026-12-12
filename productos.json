@@ -14,5 +14,45 @@
     "precioAnterior": "$287 MXN",
     "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_680693-MLA113216053204_072026-F.webp",
     "link": "https://meli.la/1yA8NNL"
+  },
+  {
+    "titulo": "Alimento Seco Nupec Nutrición Científica Senior para Raza Pequeña de 8 kg",
+    "categoria": "Mascotas",
+    "precio": "$1358 MXN",
+    "precioAnterior": "$1358 MXN",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_682495-MLA99822238287_112025-F.webp",
+    "link": "https://meli.la/1VwLdUE"
+  },
+  {
+    "titulo": "Alimento Nupec Nutrición Científica para perro senior 15kg raza mediana y grande",
+    "categoria": "Mascotas",
+    "precio": "$1930 MXN",
+    "precioAnterior": "$1930 MXN",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_805186-MLA99934072085_112025-F.webp",
+    "link": "https://meli.la/1D3U9D1"
+  },
+  {
+    "titulo": "Croquetas para perro Adulto Salmón 15kg Purina Beneful Salud Radiante",
+    "categoria": "Mascotas",
+    "precio": "$1198 MXN",
+    "precioAnterior": "$1198 MXN",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_831673-MLA113216460032_072026-F.webp",
+    "link": "https://meli.la/1L6N4pr"
+  },
+  {
+    "titulo": "Croquetas Kirkland Perro Pollo/arroz 18.1 Kg Signature",
+    "categoria": "Mascotas",
+    "precio": "$1259 MXN",
+    "precioAnterior": "$1259 MXN",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_890336-MLA99441447790_112025-F.webp",
+    "link": "https://meli.la/1F5iNXD"
+  }
+  {
+    "titulo": "Croquetas para Perro Adulto - CanPro - 25 kg",
+    "categoria": "Mascotas",
+    "precio": "$600 MXN",
+    "precioAnterior": "$600 MXN",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_846496-MLA120730681576_112026-F.webp",
+    "link": "https://meli.la/155ykpx"
   }
 ]
